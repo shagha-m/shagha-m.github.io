@@ -143,8 +143,11 @@ button:focus-visible {
 
 .skip-link {
   position: absolute;
-  left: -9999px;
-  top: 0.75rem;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
   z-index: 999;
   padding: 0.6rem 1rem;
   background: var(--burgundy);
@@ -153,7 +156,11 @@ button:focus-visible {
   border-radius: var(--radius-sm);
 }
 .skip-link:focus {
-  left: 1rem;
+  width: auto;
+  height: auto;
+  clip-path: none;
+  top: 0.75rem;
+  inset-inline-start: 1rem;
 }
 
 .wrap {
